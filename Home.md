@@ -8,7 +8,7 @@ You'll definitely need FreeType if you don't want a build error. Otherwise, just
 this repo and then Cargo build --release and you're set.
 
 The RayTracer takes command line args to position the camera and the look at position.
-Navigate to the target/release folder after you build and execute the program.
+Navigate to the target/release folder after you call Cargo build --release.
 
 You can optionally have 0, 3 or 6 command line args. 0 defaults to a preset camera position.
 3 args will specify the Eyes X , Y and Z coords.
